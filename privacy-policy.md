@@ -1,4 +1,4 @@
-# Privacy Policy
+# Privacy Policy 
 
 **Last updated:** August 25, 2026  
 **App:** Arveksi World  
