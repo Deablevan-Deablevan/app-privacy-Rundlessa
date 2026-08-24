@@ -1,11 +1,11 @@
 # Privacy Policy
 
-**Last updated:** November 3, 2025  
-**App:** Rundlessa  
-**Developer/Publisher:** Gomo Games (individual developer)  
-**Contact:** gomo.deablevan@gmail.com
+**Last updated:** August 25, 2026  
+**App:** Arveksi World  
+**Developer/Publisher:** Arveksi Games (individual developer)  
+**Contact:** arveksigames@gmail.com
 
-This Privacy Policy explains what data is collected in **Rundlessa**, how it’s used, and your choices. The app is intended for users **13+** and is **not** directed to children.
+This Privacy Policy explains what data is collected in **Arveksi World**, how it’s used, and your choices. The app is intended for users **13+** and is **not** directed to children.
 
 ---
 
@@ -62,7 +62,7 @@ We **do not sell** your personal data. We may share data with the service provid
 
 - **Personalized Ads:** You can opt out of personalized advertising and **reset your Advertising ID** in your Android device settings.
 - **Consent (where required by law):** In some regions (e.g., EU/UK), the app may display a consent form. You can change your choices at any time via that form (if shown).
-- **Contact Us:** You can always reach us at **gomo.deablevan@gmail.com** for privacy questions.
+- **Contact Us:** You can always reach us at **arveksigames@gmail.com** for privacy questions.
 
 ---
 
@@ -71,7 +71,7 @@ We **do not sell** your personal data. We may share data with the service provid
 If you have an in-game account or PlayFab data and want it deleted, use this link:  
 **https://Deablevan-Deablevan.github.io/account-deletion/**
 
-Please include relevant details (e.g., your username or player ID) so we can locate your data. We will delete eligible PlayFab records within a reasonable time. You can also email us at **gomo.deablevan@gmail.com**.
+Please include relevant details (e.g., your username or player ID) so we can locate your data. We will delete eligible PlayFab records within a reasonable time. You can also email us at **arveksigames@gmail.com**.
 
 ---
 
@@ -97,4 +97,4 @@ We apply appropriate technical and organizational measures to protect data. No s
 
 We may update this policy from time to time. The “Last updated” date at the top reflects the most recent changes.
 
-**Contact:** gomo.deablevan@gmail.com
+**Contact:** arveksigames@gmail.com
